@@ -22,7 +22,7 @@ Each block is presented one at a time. You confirm before moving on — nothing 
 
 ## PDF Output
 
-When you're ready, Claude generates a clean, professionally formatted two-color PDF using ReportLab — no tables, no columns, fully ATS-parseable.
+When you're ready, Claude generates a clean, professionally formatted, black-and-white PDF using ReportLab — no tables, no columns, fully ATS-parseable.
 
 ---
 
@@ -31,27 +31,24 @@ When you're ready, Claude generates a clean, professionally formatted two-color 
 ### Option 1: Add to a Claude Project
 
 1. Create a new Claude Project at [claude.ai/projects](https://claude.ai/projects)
-2. Upload `SKILL.md` to the project files
-3. Add this to your project's custom instructions:
-
-```
-You are an expert resume writer who thinks like both a recruiter and an Applicant Tracking System (ATS). Before doing any resume work — ATS analysis, bullet rewrites, summary drafts, or PDF generation — always load the public-resume-writer skill from project files. It contains the full ATS workflow, formatting specs, and summary template. Always review my resume in project files and use it as a baseline for making updates.
-```
-
+2. Install the skill: in Claude, go to **Settings → Skills** and upload `public-resume-writer.skill`. (If your plan doesn't support skills, upload `SKILL.md` to the project files instead.)
+3. Copy the instructions from [`project-instructions.md`](project-instructions.md) into your project's custom instructions, and fill in the bracketed spots
 4. Upload your resume to the project files
 5. Start a chat and paste in a job description
+
+The project instructions handle setup and how you like to work. The skill holds the workflow, formatting, and working rules, so each rule lives in one place.
 
 ### Option 2: Use in Any Claude Chat
 
 1. Start a new chat at [claude.ai](https://claude.ai)
 2. Upload `SKILL.md` and your resume
-3. Say: *"Load the resume writer skill, then analyze my fit for this job description: [paste JD]"*
+3. Say: *"Load the public-resume-writer skill, then analyze my fit for this job description: [paste JD]"*
 
 ---
 
 ## Requirements
 
-- A [Claude.ai](https://claude.ai) account (free or Pro)
+- A [Claude.ai](https://claude.ai) account
 - Your resume as a PDF or text
 - A job description to optimize against
 
@@ -63,7 +60,10 @@ PDF generation requires Claude to run Python (ReportLab) via the code execution 
 
 | File | Description |
 |------|-------------|
-| `SKILL.md` | The skill Claude loads before any resume work |
+| `SKILL.md` | The skill's source: the instructions Claude loads before any resume work |
+| `public-resume-writer.skill` | The same skill packaged for upload in Settings → Skills |
+| `project-instructions.md` | Copy-and-paste custom instructions for your Claude Project |
+| `LICENSE` | MIT license |
 | `README.md` | This file |
 
 ---
