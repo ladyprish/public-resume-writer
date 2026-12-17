@@ -22,7 +22,7 @@ Each block is presented one at a time. You confirm before moving on — nothing 
 
 ## PDF Output
 
-When you're ready, Claude generates a clean, professionally formatted two-color PDF using ReportLab — no tables, no columns, fully ATS-parseable.
+When you're ready, Claude generates a clean, professionally formatted, black-and-white PDF using ReportLab — no tables, no columns, fully ATS-parseable.
 
 ---
 
@@ -42,13 +42,13 @@ The project instructions handle setup and how you like to work. The skill holds 
 
 1. Start a new chat at [claude.ai](https://claude.ai)
 2. Upload `SKILL.md` and your resume
-3. Say: *"Load the resume writer skill, then analyze my fit for this job description: [paste JD]"*
+3. Say: *"Load the public-resume-writer skill, then analyze my fit for this job description: [paste JD]"*
 
 ---
 
 ## Requirements
 
-- A [Claude.ai](https://claude.ai) account (free or Pro)
+- A [Claude.ai](https://claude.ai) account
 - Your resume as a PDF or text
 - A job description to optimize against
 
