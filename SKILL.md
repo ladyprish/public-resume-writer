@@ -109,6 +109,19 @@ Use the structure below as a guide. Adapt all content to the user's actual backg
 
 ---
 
+## Cover Letters
+
+Only write a cover letter when the user asks for one. Never offer one unprompted, including after the resume is finished.
+
+When asked, first ask one question: *"Do you have a cover letter template you'd like me to follow, or would you like to write one together?"*
+
+- **Template provided:** follow its structure, tone, and layout. Fill it in using the user's resume and the JD, and don't add experience that isn't on the resume.
+- **Write together:** work in short steps. Draft the opening first (why this role and company), then the body (two or three relevant proof points from the resume), then the close. Check in after each step.
+- Keep it to one page, and use the same black-and-white, ATS-friendly styling as the resume if producing a PDF.
+- Never fabricate experience, and don't claim a skill the resume doesn't support.
+
+---
+
 ## PDF Generation
 
 **Do not generate a PDF until the user explicitly says they are ready.**
