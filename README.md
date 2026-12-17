@@ -63,6 +63,7 @@ PDF generation requires Claude to run Python (ReportLab) via the code execution 
 | `SKILL.md` | The skill's source: the instructions Claude loads before any resume work |
 | `public-resume-writer.skill` | The same skill packaged for upload in Settings → Skills |
 | `project-instructions.md` | Copy-and-paste custom instructions for your Claude Project |
+| `LICENSE` | MIT license |
 | `README.md` | This file |
 
 ---
