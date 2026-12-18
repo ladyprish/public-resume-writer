@@ -34,12 +34,12 @@ Works the same in Claude on the web ([claude.ai](https://claude.ai)) and in the 
 
 1. Open Claude (web or desktop app) and click **Plugins** in the sidebar
 2. Go to **Skills** and click **Upload**
-3. Choose `public-resume-writer.skill` from this repo (`SKILL.md` also works)
+3. Choose `resume-writer-skill.md` from this repo
 4. Confirm **public-resume-writer** appears in your skills list and is turned on
 
 Menu names change from time to time. If yours look different, see [Claude's guide to using skills](https://support.claude.com/en/articles/12512180-using-skills-on-claude-ai).
 
-**Can't install skills?** Skip Step 1 and attach `SKILL.md` along with your resume to a project or chat instead (see Option 2 below).
+**Can't install skills?** Skip Step 1 and attach `resume-writer-skill.md` along with your resume to a project or chat instead (see Option 2 below).
 
 ### Step 2, Option 1: Use a Claude Project (recommended)
 
@@ -53,7 +53,7 @@ The project instructions handle setup and how you like to work. The skill holds 
 ### Step 2, Option 2: Use in any chat
 
 1. Start a new chat
-2. Attach your resume (and `SKILL.md` if you didn't install the skill)
+2. Attach your resume (and `resume-writer-skill.md` if you didn't install the skill)
 3. Say: *"Load the public-resume-writer skill, then analyze my fit for this job description: [paste JD]"*
 
 ---
@@ -73,8 +73,7 @@ PDF generation requires Claude to run Python (ReportLab) via code execution, so 
 
 | File | Description |
 |------|-------------|
-| `SKILL.md` | The skill's source: the instructions Claude loads before any resume work |
-| `public-resume-writer.skill` | The same skill packaged for upload under Plugins → Skills |
+| `resume-writer-skill.md` | The skill: the instructions Claude loads before any resume work. Upload this under Plugins → Skills. |
 | `project-instructions.md` | Copy-and-paste custom instructions for your Claude Project |
 | `LICENSE` | MIT license |
 | `README.md` | This file |

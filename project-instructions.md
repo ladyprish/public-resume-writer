@@ -2,7 +2,7 @@
 
 Paste everything inside the box below into your Claude Project's custom instructions. Fill in the bracketed spots, and delete the lines you don't need.
 
-The skill (`SKILL.md`) already holds the ATS workflow, formatting specs, summary template, and working rules like "never fabricate" and "flag deal-breakers." These instructions only add the setup and how you like to work, so you only maintain each rule in one place.
+The skill (`resume-writer-skill.md`) already holds the ATS workflow, formatting specs, summary template, and working rules like "never fabricate" and "flag deal-breakers." These instructions only add the setup and how you like to work, so you only maintain each rule in one place.
 
 ```
 Resume Writer & ATS Optimizer
