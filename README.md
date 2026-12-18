@@ -32,16 +32,14 @@ Works the same in Claude on the web ([claude.ai](https://claude.ai)) and in the 
 
 ### Step 1: Install the skill
 
-1. Open Claude (web or desktop app) and find **Customize** in the left sidebar. If your sidebar shows **Plugins** instead, use that.
-2. Add the skill:
-   - **If you see Customize → Skills:** click **+**, then **+ Create skill**, then **Upload a skill**.
-   - **If you see Plugins:** click **Add**, then **Upload plugin**.
-3. Upload `public-resume-writer.skill`. It's a ZIP file with the skill folder inside; if the uploader rejects the file, rename it to `public-resume-writer.zip` and try again.
-4. Confirm **public-resume-writer** appears in your list and is toggled on.
+1. Open Claude (web or desktop app) and click **Plugins** in the sidebar
+2. Go to **Skills** and click **Upload**
+3. Choose `public-resume-writer.skill` from this repo (`SKILL.md` also works)
+4. Confirm **public-resume-writer** appears in your skills list and is turned on
 
 Menu names change from time to time. If yours look different, see [Claude's guide to using skills](https://support.claude.com/en/articles/12512180-using-skills-on-claude-ai).
 
-**Can't install skills?** You can skip Step 1 and upload `SKILL.md` along with your resume to a project or chat instead (see Option 2 below).
+**Can't install skills?** Skip Step 1 and attach `SKILL.md` along with your resume to a project or chat instead (see Option 2 below).
 
 ### Step 2, Option 1: Use a Claude Project (recommended)
 
@@ -76,7 +74,7 @@ PDF generation requires Claude to run Python (ReportLab) via code execution, so 
 | File | Description |
 |------|-------------|
 | `SKILL.md` | The skill's source: the instructions Claude loads before any resume work |
-| `public-resume-writer.skill` | The same skill packaged for upload under Customize → Skills (or Plugins) |
+| `public-resume-writer.skill` | The same skill packaged for upload under Plugins → Skills |
 | `project-instructions.md` | Copy-and-paste custom instructions for your Claude Project |
 | `LICENSE` | MIT license |
 | `README.md` | This file |
